@@ -1,6 +1,5 @@
 package net.mcreator.metallurgy.client.jei;
 
-import mezz.jei.api.constants.VanillaTypes;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
 import mezz.jei.api.gui.drawable.IDrawable;
 import mezz.jei.api.gui.drawable.IDrawableAnimated;
@@ -37,8 +36,7 @@ public class AlloyingRecipeCategory implements IRecipeCategory<AlloyRecipe> {
     public AlloyingRecipeCategory(IGuiHelper guiHelper) {
         this.background = guiHelper.createDrawable(TEXTURE, 0, 0, 176, 85);
 
-        this.icon = guiHelper.createDrawableIngredient(
-                VanillaTypes.ITEM_STACK,
+        this.icon = guiHelper.createDrawableItemStack(
                 new ItemStack(MetallurgyModBlocks.ALLOY_FURNACE.get())
         );
 
